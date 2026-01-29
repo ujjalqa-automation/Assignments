@@ -34,7 +34,7 @@ public class MarketResultsTest extends TestBase {
         marketResultsPage.navigateToPage(url);
         List<String[]> data = marketResultsPage.scrapeData();
 
-        Path outputPath = Path.of("OutPutData", "market_results.csv");
+        Path outputPath = Path.of("OutPutData","market_results.csv");
         CsvWriterUtil.writeToCsv(data, outputPath);
 
 
