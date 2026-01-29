@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-29T15:40:10 IST" name="Suite" finished-at="2026-01-29T15:40:40 IST" duration-ms="29663">
+  <suite started-at="2026-01-29T19:09:56 IST" name="Suite" finished-at="2026-01-29T19:10:31 IST" duration-ms="34552">
     <groups>
     </groups>
-    <test started-at="2026-01-29T15:40:10 IST" name="Test" finished-at="2026-01-29T15:40:40 IST" duration-ms="29663">
+    <test started-at="2026-01-29T19:09:56 IST" name="Test" finished-at="2026-01-29T19:10:31 IST" duration-ms="34552">
       <class name="Tests.MarketResultsTest">
-        <test-method is-config="true" signature="startReport()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T15:40:10 IST" name="startReport" finished-at="2026-01-29T15:40:10 IST" duration-ms="296" status="PASS">
+        <test-method is-config="true" signature="startReport()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T19:09:56 IST" name="startReport" finished-at="2026-01-29T19:09:56 IST" duration-ms="398" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- startReport -->
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T15:40:10 IST" name="setUp" finished-at="2026-01-29T15:40:34 IST" duration-ms="23459" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T19:09:56 IST" name="setUp" finished-at="2026-01-29T19:10:22 IST" duration-ms="26468" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -22,15 +22,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="init()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T15:40:34 IST" name="init" finished-at="2026-01-29T15:40:34 IST" duration-ms="41" status="PASS">
+        <test-method is-config="true" signature="init()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T19:10:23 IST" name="init" finished-at="2026-01-29T19:10:23 IST" duration-ms="11" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- init -->
-        <test-method signature="scrapeAndWriteCSV()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T15:40:34 IST" name="scrapeAndWriteCSV" finished-at="2026-01-29T15:40:40 IST" duration-ms="6114" status="PASS">
+        <test-method signature="scrapeAndWriteCSV()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T19:10:23 IST" name="scrapeAndWriteCSV" finished-at="2026-01-29T19:10:31 IST" duration-ms="7993" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- scrapeAndWriteCSV -->
-        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T15:40:40 IST" name="takeScreenshotOnFailure" finished-at="2026-01-29T15:40:40 IST" duration-ms="3" status="PASS">
+        <test-method is-config="true" signature="takeScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T19:10:31 IST" name="takeScreenshotOnFailure" finished-at="2026-01-29T19:10:31 IST" duration-ms="5" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -41,7 +41,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshotOnFailure -->
-        <test-method is-config="true" signature="cleanup()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T15:40:40 IST" name="cleanup" finished-at="2026-01-29T15:40:41 IST" duration-ms="1137" status="PASS">
+        <test-method is-config="true" signature="cleanup()[pri:0, instance:Tests.MarketResultsTest@368f2016]" started-at="2026-01-29T19:10:31 IST" name="cleanup" finished-at="2026-01-29T19:10:32 IST" duration-ms="1832" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- cleanup -->
